@@ -104,8 +104,8 @@ namespace EmployeePayrollSystem
         {
             Console.WriteLine("===== Employee Payroll System =====\n");
 
-            IPayroll emp1 = new FullTimeEmployee(101, "Rahul", 50000);
-            IPayroll emp2 = new PartTimeEmployee(102, "Priya", 80, 300);
+            IPayroll emp1 = new FullTimeEmployee(101, "Raj", 50000);
+            IPayroll emp2 = new PartTimeEmployee(102, "Kuldeep", 80, 300);
 
             Console.WriteLine("Full Time Employee");
             emp1.Display();
