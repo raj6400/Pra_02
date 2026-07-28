@@ -20,27 +20,8 @@ Or open the `Pra_02.sln` in Visual Studio and run the project.
 ## Sample Output
 
 ```
-===== Employee Payroll System =====
+<img width="1088" height="600" alt="image" src="https://github.com/user-attachments/assets/a22d5878-8a96-4e09-81ce-086ceb0b7604" />
 
-Full Time Employee
-Employee ID : 101
-Employee Name : Raj
-Employee Type : Full Time
-Basic Salary : 50000
-HRA          : 10000
-DA           : 5000
-Net Salary   : 65000
-
----------------------------
-
-Part Time Employee
-Employee ID : 102
-Employee Name : Kuldeep
-Employee Type : Part Time
-Hours Worked : 80
-Rate/Hour    : 300
-Net Salary   : 24000
-```
 
 ## Files
 
