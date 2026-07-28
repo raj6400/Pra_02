@@ -42,7 +42,8 @@ Rate/Hour    : 300
 Net Salary   : 24000
 ```
 
-![Sample Output](images/screenshot.png)
+<img width="696" height="384" alt="image" src="https://github.com/user-attachments/assets/ed773ecd-f1e7-4dc4-a6f5-b4ea138e00f2" />
+
 
 ## Files
 
