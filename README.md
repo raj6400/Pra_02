@@ -20,7 +20,8 @@ Or open the `Pra_02.sln` in Visual Studio and run the project.
 ## Sample Output
 
 ```
-<img width="1088" height="600" alt="image" src="https://github.com/user-attachments/assets/a22d5878-8a96-4e09-81ce-086ceb0b7604" />
+<img width="1088" height="600" alt="image" src="https://github.com/user-attachments/assets/66be0084-63e3-44ad-b776-c5fed3e8cd02" />
+
 
 
 ## Files
